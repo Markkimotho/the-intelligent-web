@@ -83,24 +83,24 @@ footer{text-align:center;margin:0 auto 48px;max-width:680px;font-size:15px;color
 
 /* The Intelligent Web | front page */
 #top{border:0;padding:19px 0 12px;gap:24px}
-#top .imprint{gap:10px;font:700 24px/1.08 Space,DMSans,sans-serif;letter-spacing:-.065em;white-space:nowrap}
+#top .imprint{gap:10px;font:700 24px/1.08 Space,DMSans,sans-serif;letter-spacing:-.047em;white-space:nowrap}
 #top .imprint svg{flex:none}
 #top i{flex:1;height:3px;background:radial-gradient(circle closest-side,#8ab59d 84%,transparent 100%) left center/9px 3px repeat-x}
 #top a{font:700 28px/1 Hand,cursive;color:var(--ink);white-space:nowrap;letter-spacing:-.028em}
-#top a span{display:inline;color:var(--green);font:700 .68em/1 DMSans,sans-serif;vertical-align:.1em}
+#top a span{display:inline;margin-left:.2em;color:var(--green);font:700 .68em/1 DMSans,sans-serif;vertical-align:.1em}
 .opening{display:grid;grid-template-columns:51% 43.5%;justify-content:space-between;align-items:center;margin:20px auto 54px;color:var(--ink);container-type:inline-size}
-#headline{grid-column:1/-1;display:flex;align-items:baseline;justify-content:center;padding-right:.29em;gap:.19em;white-space:nowrap;margin:0 0 .34em;font:700 min(12.6vw,150px)/1.04 Space,DMSans,sans-serif;letter-spacing:-.086em;color:#0d382d}
+#headline{grid-column:1/-1;display:flex;align-items:baseline;justify-content:center;padding-right:.29em;gap:.19em;white-space:nowrap;margin:0 0 .14em;font:700 min(12.0vw,142px)/1.04 Space,DMSans,sans-serif;letter-spacing:-.058em;color:#0d382d}
 #headline em{position:relative;isolation:isolate;display:inline-block;transform:rotate(-6deg) translateY(-.035em);color:#00754b;font:700 1.23em/1 Hand,cursive;letter-spacing:-.046em}
 .swash,.spark{pointer-events:none;position:absolute}
 .swash{width:94%;height:19%;left:3%;bottom:1%;z-index:-1}
-.spark{width:14%;height:auto;right:-14.8%;top:2%;transform:rotate(8deg)}
+.spark{width:12%;height:auto;right:-26%;top:6%;color:#dda72a;transform:rotate(8deg)}
 .print{background:#dff6eb;padding:8px;transform:rotate(-1.6deg);mask:radial-gradient(circle at 50% 0,transparent 3px,black 3.7px) top/13px 100% repeat-x,radial-gradient(circle at 50% 100%,transparent 3px,black 3.7px) bottom/13px 100% repeat-x,radial-gradient(circle at 0 50%,transparent 3px,black 3.7px) left/100% 13px repeat-y,radial-gradient(circle at 100% 50%,transparent 3px,black 3.7px) right/100% 13px repeat-y;mask-composite:intersect}
 .print img{display:block;width:100%;height:auto}
 .lede{padding-right:3%}
 .credit{display:flex;align-items:center;gap:.8em;font:400 clamp(11px,1.06vw,12.5px)/1.4 var(--mono);color:var(--green);text-transform:uppercase;letter-spacing:.045em}
 .credit span{font-weight:700}
 .lede p{font:400 clamp(17px,1.75vw,20px)/1.48 DMSans,sans-serif;letter-spacing:-.018em;margin:16px 0 15px;text-wrap:pretty}
-.lede strong{display:block;font:700 clamp(24px,2.52vw,30px)/1.13 Space,DMSans,sans-serif;letter-spacing:-.055em;margin-bottom:.42em;text-wrap:balance}
+.lede strong{display:block;font:700 clamp(24px,2.52vw,30px)/1.13 Space,DMSans,sans-serif;letter-spacing:-.048em;margin-bottom:.42em;text-wrap:balance}
 .lede a{display:inline-flex;align-items:center;gap:11px;color:#065839;text-decoration:none;font:700 clamp(17px,1.68vw,20px)/1.25 Space,DMSans,sans-serif;letter-spacing:-.04em;position:relative;isolation:isolate;padding:9px 0}
 .lede a:before{content:"";position:absolute;left:-1%;right:15%;bottom:17%;height:25%;background:#ffdf76;z-index:-1;clip-path:polygon(0 15%,99% 0,98% 44%,100% 90%,1% 100%)}
 .lede a svg{margin-top:.45em;transition:transform .2s cubic-bezier(.23,1,.32,1)}
@@ -120,7 +120,7 @@ footer{text-align:center;margin:0 auto 48px;max-width:680px;font-size:15px;color
 @media(max-width:760px){
  #top{gap:12px;padding:14px 0 6px}#top .imprint{font-size:20px;gap:6px}#top .imprint svg{width:41px;height:37px}#top a{font-size:23px}
  .opening{grid-template-columns:100%;max-width:530px;margin:14px auto 34px}
- #headline{font-size:min(12.6vw,73px);margin-bottom:.49em}
+ #headline{font-size:min(12vw,70px);margin-bottom:.25em}
  .print{width:98%;margin:0 auto 28px;padding:6px}
  .credit{font-size:12px}.lede p{font-size:18px;margin:11px 0 7px}.lede strong{font-size:25px}
  .lede a{font-size:19px}
@@ -137,10 +137,10 @@ footer{text-align:center;margin:0 auto 48px;max-width:680px;font-size:15px;color
  .route a{grid-template-columns:64px 1fr;gap:6px;font-size:16px;padding-left:25px}
  .route b{font-size:22px}
 }
-#headline{margin-bottom:.12em}
-.translation{grid-column:1/-1;display:flex;align-items:center;gap:20px;justify-content:center;margin:0 0 clamp(28px,3.7vw,43px);font:400 clamp(18px,2.4vw,28px)/1.25 var(--serif);letter-spacing:-.035em;text-align:center;text-wrap:balance}
+.translation{grid-column:1/-1;display:flex;align-items:center;gap:20px;justify-content:center;margin:0 0 clamp(28px,3.7vw,43px);font:400 clamp(18px,2.4vw,28px)/1.25 var(--serif);letter-spacing:-.024em;text-align:center;text-wrap:balance}
 .translation:before,.translation:after{content:"";width:6%;height:1px;background:#84b099}
-@media(max-width:760px){#headline{margin-bottom:.25em}.translation{font-size:clamp(16px,4.4vw,22px);gap:0;margin-bottom:25px}.translation:before,.translation:after{display:none}}
+@media(max-width:760px){.translation{font-size:clamp(16px,4.4vw,22px);gap:0;margin-bottom:25px}.translation:before,.translation:after{display:none}}
+@media(max-width:360px){#top i{display:none}#top .imprint{font-size:13.5px}#top .imprint svg{width:25px}#top a{font-size:16px}.translation{font-size:4.35vw}}
 </style></head><body><div id="progress"></div><header id="top">
   <span class="imprint"><svg viewBox="0 0 56 48" width="53" height="46" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
       <path d="M1 21C17 6 21 39 10 35C1 31 23 13 26 25" stroke-width="2.4" stroke-dasharray=".25 4.6"/>
